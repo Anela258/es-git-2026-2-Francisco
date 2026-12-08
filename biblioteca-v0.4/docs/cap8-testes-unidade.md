@@ -2,7 +2,6 @@
 
 # Cobertura Antes
 ![Cobertura antes](cobertura-1.png)
-
 # Cobertura Depois
 ![Cobertura depois](cobertura-2.png)
 
